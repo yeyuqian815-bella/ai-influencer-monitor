@@ -1,31 +1,39 @@
-# Node.js
+# Dependency directories
 node_modules/
 dist/
 build/
-.npm
-.eslintcache
+coverage/
 
-# Environment
+# Environment variables
 .env
 .env.local
-.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
 
-# Database
+# SQLite database
 *.sqlite
-*.sqlite-journal
+*.sqlite3
+*.db
+backend/database.sqlite
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 
 # Logs
-logs
-*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+logs/
+*.log
 
-# OS
-.DS_Store
-Thumbs.db
-
-# IDEs
+# IDE files
 .vscode/
 .idea/
 *.swp
