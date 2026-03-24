@@ -50,6 +50,16 @@ npm run build
 npm start
 ```
 
+## 部署说明 (Vercel)
+
+由于项目采用了前端 Vite + 后端 Express 的结构，在 Vercel 部署时需要注意：
+
+1. **输出目录**：已在 `vercel.json` 中配置 `outputDirectory: "frontend/dist"`。
+2. **后端服务**：Vercel 主要是静态托管和 Serverless 函数。当前的后端使用 SQLite 数据库，不支持在 Vercel 这种无状态环境下持久化数据。建议：
+   - 将前端部署到 Vercel。
+   - 将后端部署到支持持久化存储的服务（如 Render, Railway, 或自己的服务器）。
+   - 或者将数据库迁移到云数据库（如 Supabase, MongoDB Atlas）。
+
 ## 技术栈
 
 - **前端**: React, React Router, Recharts, Tailwind CSS, Lucide Icons, dayjs
